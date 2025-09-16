@@ -1,10 +1,10 @@
 # Product Backlog #
 
-## Work Item 1: Pick a nutrition database ##
+## Work Item 1: Pick a nutritional database ##
 
 ### User Story ###
 
-As a developer, I want to know which ingredients are healthy or unhealthy so that I can develop a program that can recognize healthy ingredients from unhealthy ingredients.
+As a developer, I want to know which ingredients are healthy or unhealthy so that I can place it on a health index and display it to the program user.
 
 ## Work Item 2: Read nutrition data from user ##
 
